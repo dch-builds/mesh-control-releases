@@ -4,12 +4,17 @@
 
 ## English
 
-Binaries and updates for **Mesh Control**, a Windows application to drive a
-[MeshCentral](https://meshcentral.com) server: remote desktop, terminal, file
-transfer and power actions. The user interface is in French for now.
+Binaries and updates for **Mesh Control**, a Windows and macOS application to
+drive a [MeshCentral](https://meshcentral.com) server: remote desktop,
+terminal, file transfer and power actions. The interface is available in
+English and French.
 
 This repository holds no source code. It is only a distribution point: the
 application looks for its updates here and applies them on its own.
+
+**User guide:** the [Mesh Control wiki](https://github.com/dch-builds/mesh-control/wiki),
+in English and French, walks through installation and every feature with
+screenshots.
 
 **Source code:** [dch-builds/mesh-control](https://github.com/dch-builds/mesh-control)
 (MIT License). You can read it, build it yourself and report issues there.
@@ -22,6 +27,12 @@ administrator rights: it goes into the user's profile.
 
 > Windows shows a SmartScreen warning on first launch, as the executable is not
 > digitally signed. Click "More info", then "Run anyway".
+
+On a Mac, open `MeshControl-osx-arm64-Setup.pkg` (Apple silicon) or
+`MeshControl-osx-x64-Setup.pkg` (Intel processor).
+
+Step-by-step instructions, for Windows and macOS, are in the user guide:
+[Installation and first launch](https://github.com/dch-builds/mesh-control/wiki/Installation-and-first-launch).
 
 ### Updates
 
@@ -46,13 +57,18 @@ belong to their respective owners.
 
 ## Français
 
-Binaires et mises à jour de **Mesh Control**, application Windows pour piloter un
-serveur [MeshCentral](https://meshcentral.com) : bureau à distance, terminal,
-transfert de fichiers et actions d'alimentation.
+Binaires et mises à jour de **Mesh Control**, application Windows et macOS pour
+piloter un serveur [MeshCentral](https://meshcentral.com) : bureau à distance,
+terminal, transfert de fichiers et actions d'alimentation. L'interface existe
+en français et en anglais.
 
 Ce dépôt ne contient aucun code source. Il sert uniquement de point de
 distribution : l'application y cherche ses mises à jour et les applique
 elle-même.
+
+**Guide d'utilisation :** le [wiki de Mesh Control](https://github.com/dch-builds/mesh-control/wiki),
+en français et en anglais, présente l'installation et chaque fonction avec des
+captures d'écran.
 
 **Code source :** [dch-builds/mesh-control](https://github.com/dch-builds/mesh-control)
 (licence MIT). Vous pouvez le lire, le compiler vous-même et y signaler les
@@ -68,6 +84,12 @@ l'utilisateur.
 > Windows affiche un avertissement SmartScreen au premier lancement,
 > l'exécutable n'étant pas signé numériquement. Cliquer sur « Informations
 > complémentaires » puis « Exécuter quand même ».
+
+Sur un Mac, ouvrir `MeshControl-osx-arm64-Setup.pkg` (Apple silicon) ou
+`MeshControl-osx-x64-Setup.pkg` (processeur Intel).
+
+Les étapes détaillées, pour Windows et macOS, sont dans le guide :
+[Installation et premier lancement](https://github.com/dch-builds/mesh-control/wiki/Installation-et-premier-lancement).
 
 ### Mises à jour
 
